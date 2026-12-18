@@ -15,7 +15,7 @@ export function FooterContactDetails() {
     </a>
     <a className="footer-contact-row items-start" href="https://maps.app.goo.gl/snaEU1htSqjmbrc89" target="_blank" rel="noopener noreferrer">
       <span className="footer-contact-icon"><MapPin aria-hidden="true" className="size-4" /></span>
-      <address className="not-italic"><LocalizedText en={address} my={address} th="เลขที่ B-7 ถนน Taw Win เขต 4 ย่าน 9 ไมล์ เมืองมายันโกน ภูมิภาคย่างกุ้ง เมียนมา" /></address>
+      <address className="not-italic"><LocalizedText en={address} my={address} th="เลขที่ B-7 ถนน Taw Win แขวงที่ 4 ย่าน 9 Mile เมืองมายางโกน ภูมิภาคย่างกุ้ง ประเทศเมียนมา" /></address>
     </a>
   </div>;
 }

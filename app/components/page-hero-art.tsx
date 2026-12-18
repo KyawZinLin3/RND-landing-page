@@ -96,7 +96,7 @@ function TransferVisual() {
     <div className="mt-5 grid grid-cols-3 gap-2">
       {(isThai ? ["ลงทะเบียน", "โอนเงิน", "รับเงิน"] : ["Register", "Transfer", "Receive"]).map((item, index) => <div key={item} className="rounded-xl border border-white bg-white px-2 py-3 text-center"><span className="mx-auto grid size-6 place-items-center rounded-full bg-soft text-[9px] font-extrabold text-coral">0{index + 1}</span><span className="mt-2 block text-[9px] font-bold text-ink">{item}</span></div>)}
     </div>
-    <p className="mt-4 text-center text-[10px] font-semibold text-muted">{isThai ? "ขั้นตอนตามแผน · ติดตามรายละเอียดเร็ว ๆ นี้" : "Planned journey · details coming soon"}</p>
+    <p className="mt-4 text-center text-[10px] font-semibold text-muted">{isThai ? "ขั้นตอนการโอนตามแผน · จะแจ้งรายละเอียดเพิ่มเติมในเร็ว ๆ นี้" : "Planned journey · details coming soon"}</p>
   </div>;
 }
 
@@ -134,7 +134,7 @@ function NewsVisual() {
 function CareersVisual() {
   const isThai = useSiteLanguage().language === "th";
   return <div className="mt-6 rounded-[24px] bg-soft p-4 sm:p-5">
-    <div className="flex items-center justify-between rounded-2xl bg-white p-4 shadow-sm"><div><span className="rounded-full bg-[#e8f5ff] px-2.5 py-1 text-[9px] font-extrabold text-[#0870d1]">{isThai ? "ตำแหน่งที่เปิดรับ" : "CURRENT OPENING"}</span><p className="mt-3 text-sm font-extrabold text-ink">{isThai ? "เจ้าหน้าที่กำกับดูแลและป้องกันการฟอกเงิน" : "Compliance & AML Officer"}</p><p className="mt-1 text-[10px] font-semibold text-muted">{isThai ? "การกำกับดูแล · ย่างกุ้ง" : "Compliance · Yangon"}</p></div><span className="grid size-11 place-items-center rounded-2xl bg-soft text-coral"><BriefcaseBusiness className="size-5" /></span></div>
+    <div className="flex items-center justify-between rounded-2xl bg-white p-4 shadow-sm"><div><span className="rounded-full bg-[#e8f5ff] px-2.5 py-1 text-[9px] font-extrabold text-[#0870d1]">{isThai ? "ตำแหน่งที่เปิดรับ" : "CURRENT OPENING"}</span><p className="mt-3 text-sm font-extrabold text-ink">{isThai ? "เจ้าหน้าที่กำกับดูแลการปฏิบัติตามกฎระเบียบและ AML" : "Compliance & AML Officer"}</p><p className="mt-1 text-[10px] font-semibold text-muted">{isThai ? "การกำกับดูแล · ย่างกุ้ง" : "Compliance · Yangon"}</p></div><span className="grid size-11 place-items-center rounded-2xl bg-soft text-coral"><BriefcaseBusiness className="size-5" /></span></div>
     <div className="mt-4 flex items-center justify-between rounded-2xl bg-ink p-4 text-white"><div><p className="text-[10px] font-extrabold">{isThai ? "คนคือหัวใจสำคัญ" : "People make the difference"}</p><p className="mt-1 text-[9px] text-white/60">{isThai ? "สร้างบริการที่เชื่อมโยงชุมชน" : "Build services that connect communities"}</p></div><div className="flex -space-x-2"><span className="grid size-8 place-items-center rounded-full border-2 border-ink bg-[#f6d5bd] text-ink"><UserRound className="size-4" /></span><span className="grid size-8 place-items-center rounded-full border-2 border-ink bg-[#b9e8ff] text-ink"><UserRound className="size-4" /></span><span className="grid size-8 place-items-center rounded-full border-2 border-ink bg-[#ffd6cb] text-ink"><UserRound className="size-4" /></span></div></div>
   </div>;
 }

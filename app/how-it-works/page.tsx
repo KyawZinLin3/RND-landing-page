@@ -30,7 +30,7 @@ const transferSteps = [
     titleTh: "สร้างรายการโอน",
     titleMy: "ငွေလွှဲမှု ပြုလုပ်ခြင်း",
     description: "Enter your recipient details, review the transfer information, and complete payment using an available method.",
-    descriptionTh: "กรอกข้อมูลผู้รับ ตรวจสอบรายละเอียดการโอน และชำระเงินผ่านช่องทางที่รองรับ",
+    descriptionTh: "กรอกข้อมูลผู้รับ ตรวจสอบรายละเอียดการโอน และชำระเงินผ่านช่องทางที่เปิดให้บริการ",
     descriptionMy: "လက်ခံသူ၏ အချက်အလက်များကို ဖြည့်သွင်းပြီး ငွေလွှဲအသေးစိတ်ကို ပြန်လည်စစ်ဆေးပါ။ ထို့နောက် ရရှိနိုင်သော ငွေပေးချေမှုနည်းလမ်းဖြင့် ငွေပေးချေပါ။",
   },
   {
@@ -41,7 +41,7 @@ const transferSteps = [
     titleTh: "เงินถึงผู้รับในเมียนมา",
     titleMy: "ငွေလက်ခံရရှိခြင်း",
     description: "Your recipient receives the transfer through a supported payout method.",
-    descriptionTh: "ผู้รับจะได้รับเงินผ่านช่องทางรับเงินที่รองรับ",
+    descriptionTh: "ผู้รับจะได้รับเงินผ่านช่องทางการจ่ายเงินที่รองรับ",
     descriptionMy: "သတ်မှတ်ထားသော ငွေလက်ခံနည်းလမ်းမှတစ်ဆင့် လက်ခံသူထံ ငွေရောက်ရှိပါမည်။",
   },
 ];
@@ -53,7 +53,7 @@ export default function HowItWorksPage() {
       <section className="hero-shell">
         <div className="hero-content mx-auto grid max-w-[1200px] items-center gap-10 px-5 py-16 md:grid-cols-[1fr_.9fr] md:px-8 md:py-20">
           <div><h1 className="how-it-works-title max-w-3xl text-4xl font-extrabold leading-[1.05] tracking-[-.05em] sm:text-5xl md:text-6xl"><LocalizedText en="How It Works" th="วิธีใช้งาน" my="ငွေလွှဲလုပ်ငန်းစဉ် အဆင့်များ" /></h1>
-          <p className="mt-6 max-w-2xl text-base leading-7 text-muted md:text-lg md:leading-8"><LocalizedText en="Three clear steps are planned for the Mingalarpar remittance journey. Final service details will be confirmed before launch." th="เราวางแผนให้การโอนเงินด้วย Mingalarpar มี 3 ขั้นตอน โดยจะยืนยันรายละเอียดก่อนเปิดให้บริการ" my="Mingalarpar ဖြင့် ငွေလွှဲရန် အဆင့်သုံးဆင့်ကို ရှင်းလင်းစွာ ဖော်ပြထားပါသည်။ ဝန်ဆောင်မှုအသေးစိတ်ကို စတင်မိတ်ဆက်မီ အတည်ပြုထုတ်ပြန်ပါမည်။" /></p></div>
+          <p className="mt-6 max-w-2xl text-base leading-7 text-muted md:text-lg md:leading-8"><LocalizedText en="Three clear steps are planned for the Mingalarpar remittance journey. Final service details will be confirmed before launch." th="เราวางแผนให้การโอนเงินผ่าน Mingalarpar มี 3 ขั้นตอนที่ชัดเจน โดยจะยืนยันรายละเอียดของบริการก่อนเปิดให้บริการ" my="Mingalarpar ဖြင့် ငွေလွှဲရန် အဆင့်သုံးဆင့်ကို ရှင်းလင်းစွာ ဖော်ပြထားပါသည်။ ဝန်ဆောင်မှုအသေးစိတ်ကို စတင်မိတ်ဆက်မီ အတည်ပြုထုတ်ပြန်ပါမည်။" /></p></div>
           <PageHeroArt kind="how-it-works" />
         </div>
       </section>
