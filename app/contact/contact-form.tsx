@@ -5,11 +5,20 @@ import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useSiteLanguage } from "../components/language-provider";
 
+const categoriesTh: Record<string, string> = {
+  "General Enquiry": "สอบถามทั่วไป",
+  "Customer support": "บริการลูกค้า",
+  Complaint: "ร้องเรียน",
+  "Report Fraud": "แจ้งเหตุฉ้อโกง",
+  Partnership: "ความร่วมมือทางธุรกิจ",
+};
+
 const categories = ["General Enquiry", "Customer support", "Complaint", "Report Fraud", "Partnership"];
 
 export default function ContactForm() {
   const { language } = useSiteLanguage();
   const isMyanmar = language === "my";
+  const isThai = language === "th";
   const [status, setStatus] = useState("");
   const [submitting, setSubmitting] = useState(false);
 
@@ -34,11 +43,11 @@ export default function ContactForm() {
         }),
       });
       const result = await response.json().catch(() => ({}));
-      if (!response.ok) throw new Error(result.error || (isMyanmar ? "စာမပို့နိုင်ပါ။ ထပ်မံကြိုးစားပါ။" : "We couldn’t send your message. Please try again."));
+      if (!response.ok) throw new Error(result.error || (isThai ? "ส่งข้อความไม่ได้ โปรดลองอีกครั้ง" : isMyanmar ? "စာမပို့နိုင်ပါ။ ထပ်မံကြိုးစားပါ။" : "We couldn’t send your message. Please try again."));
       form.reset();
-      setStatus(isMyanmar ? "သင့်စာကို ပေးပို့ပြီးပါပြီ။ ကျွန်ုပ်တို့အဖွဲ့မှ အမြန်ဆုံး ပြန်လည်ဆက်သွယ်ပါမည်။" : "Your message has been sent. Our team will get back to you as soon as possible.");
+      setStatus(isThai ? "ส่งข้อความแล้ว ทีมงานจะติดต่อกลับโดยเร็วที่สุด" : isMyanmar ? "သင့်စာကို ပေးပို့ပြီးပါပြီ။ ကျွန်ုပ်တို့အဖွဲ့မှ အမြန်ဆုံး ပြန်လည်ဆက်သွယ်ပါမည်။" : "Your message has been sent. Our team will get back to you as soon as possible.");
     } catch (error) {
-      setStatus(isMyanmar ? "စာမပို့နိုင်ပါ။ ထပ်မံကြိုးစားပါ။" : error instanceof Error ? error.message : "We couldn’t send your message. Please try again.");
+      setStatus(isThai ? "ส่งข้อความไม่ได้ โปรดลองอีกครั้ง" : isMyanmar ? "စာမပို့နိုင်ပါ။ ထပ်မံကြိုးစားပါ။" : error instanceof Error ? error.message : "We couldn’t send your message. Please try again.");
     } finally {
       setSubmitting(false);
     }
@@ -47,31 +56,31 @@ export default function ContactForm() {
   return (
     <form onSubmit={handleSubmit} className="contact-form mt-6 grid gap-4">
       <div className="grid gap-5 sm:grid-cols-2">
-        <label className="grid gap-2 text-sm font-bold" htmlFor="contact-name">{isMyanmar ? "အမည်" : "Name"}
+        <label className="grid gap-2 text-sm font-bold" htmlFor="contact-name">{isThai ? "ชื่อ" : isMyanmar ? "အမည်" : "Name"}
           <input id="contact-name" name="name" type="text" autoComplete="name" required maxLength={120} className="contact-field h-12 rounded-xl border px-4 font-medium outline-none transition focus:border-coral focus:ring-2 focus:ring-coral/15" />
         </label>
-        <label className="grid gap-2 text-sm font-bold" htmlFor="contact-email">{isMyanmar ? "အီးမေးလ်" : "Email"}
+        <label className="grid gap-2 text-sm font-bold" htmlFor="contact-email">{isThai ? "อีเมล" : isMyanmar ? "အီးမေးလ်" : "Email"}
           <input id="contact-email" name="email" type="email" autoComplete="email" required maxLength={254} className="contact-field h-12 rounded-xl border px-4 font-medium outline-none transition focus:border-coral focus:ring-2 focus:ring-coral/15" />
         </label>
       </div>
-      <label className="grid gap-2 text-sm font-bold" htmlFor="contact-category">{isMyanmar ? "အမျိုးအစား" : "Category"}
+      <label className="grid gap-2 text-sm font-bold" htmlFor="contact-category">{isThai ? "หมวดหมู่" : isMyanmar ? "အမျိုးအစား" : "Category"}
         <select id="contact-category" name="category" required defaultValue="" className="contact-field contact-select h-12 rounded-xl border px-4 font-medium outline-none transition focus:border-coral focus:ring-2 focus:ring-coral/15">
-          <option value="" disabled>{isMyanmar ? "အမျိုးအစားရွေးချယ်ပါ" : "Select a category"}</option>
-          {categories.map((category) => <option key={category} value={category}>{isMyanmar ? ({ "General Enquiry": "အထွေထွေစုံစမ်းမေးမြန်းမှု", "Customer support": "ဖောက်သည်အကူအညီ", Complaint: "တိုင်ကြားမှု", "Report Fraud": "လိမ်လည်မှုတိုင်ကြားရန်", Partnership: "မိတ်ဖက်ပူးပေါင်းမှု" } as Record<string, string>)[category] : category}</option>)}
+          <option value="" disabled>{isThai ? "เลือกหมวดหมู่" : isMyanmar ? "အမျိုးအစားရွေးချယ်ပါ" : "Select a category"}</option>
+          {categories.map((category) => <option key={category} value={category}>{isThai ? categoriesTh[category] : isMyanmar ? ({ "General Enquiry": "အထွေထွေစုံစမ်းမေးမြန်းမှု", "Customer support": "ဖောက်သည်အကူအညီ", Complaint: "တိုင်ကြားမှု", "Report Fraud": "လိမ်လည်မှုတိုင်ကြားရန်", Partnership: "မိတ်ဖက်ပူးပေါင်းမှု" } as Record<string, string>)[category] : category}</option>)}
         </select>
       </label>
-      <label className="grid gap-2 text-sm font-bold" htmlFor="contact-subject">{isMyanmar ? "အကြောင်းအရာ" : "Subject"} <span className="font-normal text-muted">{isMyanmar ? "(မဖြစ်မနေမဟုတ်ပါ)" : "(optional)"}</span>
+      <label className="grid gap-2 text-sm font-bold" htmlFor="contact-subject">{isThai ? "หัวข้อ" : isMyanmar ? "အကြောင်းအရာ" : "Subject"} <span className="font-normal text-muted">{isThai ? "(ไม่บังคับ)" : isMyanmar ? "(မဖြစ်မနေမဟုတ်ပါ)" : "(optional)"}</span>
         <input id="contact-subject" name="subject" type="text" maxLength={160} className="contact-field h-12 rounded-xl border px-4 font-medium outline-none transition focus:border-coral focus:ring-2 focus:ring-coral/15" />
       </label>
-      <label className="grid gap-2 text-sm font-bold" htmlFor="contact-message">{isMyanmar ? "စာသား" : "Message"}
+      <label className="grid gap-2 text-sm font-bold" htmlFor="contact-message">{isThai ? "ข้อความ" : isMyanmar ? "စာသား" : "Message"}
         <textarea id="contact-message" name="message" required rows={5} maxLength={5000} className="contact-field resize-y rounded-xl border px-4 py-3 font-medium leading-6 outline-none transition focus:border-coral focus:ring-2 focus:ring-coral/15" />
       </label>
-      <label className="contact-honeypot" aria-hidden="true">Leave this field empty
+      <label className="contact-honeypot" aria-hidden="true">{isThai ? "เว้นช่องนี้ว่างไว้" : "Leave this field empty"}
         <input name="company" type="text" tabIndex={-1} autoComplete="off" />
       </label>
       <div className="flex flex-wrap items-center gap-4">
-        <Button variant="coral" type="submit" disabled={submitting}>{submitting ? (isMyanmar ? "ပေးပို့နေပါသည်…" : "Sending…") : (isMyanmar ? "စာပို့ရန်" : "Send message")} <ArrowRight aria-hidden="true" className="size-4" /></Button>
-        <p role="status" aria-live="polite" className="text-xs leading-5 text-muted">{status || (isMyanmar ? "သင့်စာကို ကျွန်ုပ်တို့အဖွဲ့ထံ လုံခြုံစွာ ပေးပို့ပါမည်။" : "Your message will be sent securely to our team.")}</p>
+        <Button variant="coral" type="submit" disabled={submitting}>{submitting ? (isThai ? "กำลังส่ง…" : isMyanmar ? "ပေးပို့နေပါသည်…" : "Sending…") : (isThai ? "ส่งข้อความ" : isMyanmar ? "စာပို့ရန်" : "Send message")} <ArrowRight aria-hidden="true" className="size-4" /></Button>
+        <p role="status" aria-live="polite" className="text-xs leading-5 text-muted">{status || (isThai ? "เราจะส่งข้อความของคุณถึงทีมงานอย่างปลอดภัย" : isMyanmar ? "သင့်စာကို ကျွန်ုပ်တို့အဖွဲ့ထံ လုံခြုံစွာ ပေးပို့ပါမည်။" : "Your message will be sent securely to our team.")}</p>
       </div>
     </form>
   );

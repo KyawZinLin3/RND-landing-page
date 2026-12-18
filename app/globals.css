@@ -16,11 +16,14 @@
 html { scrollbar-width: none; -ms-overflow-style: none; }
 html::-webkit-scrollbar { display: none; }
 body { margin: 0; background: #f5faff; font-family: var(--font-manrope), sans-serif; }
+html[lang="th"] :is(h1, h2, h3) { line-height: 1.4; letter-spacing: normal; }
+html[lang="th"] :is(button, a, small, span, p) { letter-spacing: normal; }
 html[lang="my"] h1, html[lang="my"] h2, html[lang="my"] h3, main[lang="my"] h1, main[lang="my"] h2, main[lang="my"] h3 { line-height: 1.6; letter-spacing: normal; }
 html[lang="my"] h1[class*="text-4xl"], html[lang="my"] h1[class*="text-5xl"], html[lang="my"] h1[class*="text-6xl"], html[lang="my"] h2[class*="text-3xl"], html[lang="my"] h2[class*="text-4xl"], html[lang="my"] h2[class*="text-5xl"], html[lang="my"] h2.contact-form-title { font-size: clamp(1.8rem, 3.7vw, 2.9rem); line-height: 1.6; letter-spacing: normal; }
 button, input, select { font: inherit; }
 .scroll-cue { bottom: max(1rem, env(safe-area-inset-bottom)); }
 @media (min-width: 768px) { .scroll-cue { bottom: 1.5rem; } }
+.site-header :is(a, summary, button) { font-size: 15px; }
 .nav-link { position: relative; }
 .nav-link::after { position: absolute; right: 0; bottom: 0; left: 0; height: 2px; border-radius: 999px; background: #2545f4; content: ""; transform: scaleX(0); transform-origin: left center; transition: transform .28s cubic-bezier(.22,1,.36,1); }
 .nav-link[aria-current="location"]::after, .nav-link[aria-current="page"]::after, .nav-link:hover::after, .nav-link:focus-visible::after { transform: scaleX(1); }

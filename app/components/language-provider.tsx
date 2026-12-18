@@ -2,7 +2,7 @@
 
 import { createContext, useContext, useEffect, useState, type ReactNode } from "react";
 
-export type SiteLanguage = "en" | "my";
+export type SiteLanguage = "en" | "my" | "th";
 
 type LanguageContextValue = {
   language: SiteLanguage;
@@ -17,7 +17,7 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
 
   useEffect(() => {
     const saved = window.localStorage.getItem("rt-site-language");
-    if (saved === "en" || saved === "my") setLanguage(saved);
+    if (saved === "en" || saved === "my" || saved === "th") setLanguage(saved);
     setHydrated(true);
   }, []);
 
@@ -36,7 +36,7 @@ export function useSiteLanguage() {
   return context;
 }
 
-export function LocalizedText({ en, my }: { en: ReactNode; my: ReactNode }) {
+export function LocalizedText({ en, my, th }: { en: ReactNode; my: ReactNode; th: ReactNode }) {
   const { language } = useSiteLanguage();
-  return <>{language === "my" ? my : en}</>;
+  return <>{language === "th" ? th : language === "my" ? my : en}</>;
 }

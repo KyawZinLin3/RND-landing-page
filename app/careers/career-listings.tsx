@@ -84,6 +84,77 @@ const vacancies: Vacancy[] = [
   },
 ];
 
+const vacanciesTh: Vacancy[] = [
+  {
+    title: "เจ้าหน้าที่กำกับดูแลและป้องกันการฟอกเงิน",
+    category: "การกำกับดูแล",
+    location: "ย่างกุ้ง เมียนมา",
+    summary: "ดูแลแผนงานด้านกฎระเบียบให้ Mingalarpar ปฏิบัติตามมาตรฐานสูงสุดด้านการป้องกันการฟอกเงินและการรู้จักลูกค้า",
+    responsibilities: [
+      "ออกแบบและดูแลกรอบการปฏิบัติงานด้าน AML, KYC และ CFT",
+      "ทบทวนผลการติดตามธุรกรรมและส่งต่อกรณีที่น่าสงสัย",
+      "ประสานงานกับหน่วยงานกำกับดูแลในเมียนมาและจัดทำรายงานตามข้อกำหนด",
+      "อบรมทีมงานเรื่องนโยบายและขั้นตอนการปฏิบัติตามกฎระเบียบ",
+    ],
+    qualifications: [
+      "มีประสบการณ์อย่างน้อย 3 ปีด้านการกำกับดูแล การป้องกันการฟอกเงิน หรือการบริหารความเสี่ยงในสถาบันการเงินหรือบริษัทโอนเงิน",
+      "นำความรู้ด้านกฎระเบียบการโอนเงินของเมียนมาไปใช้ได้จริง",
+      "หากมีใบรับรอง ACAMS หรือเทียบเท่าจะได้รับการพิจารณาเป็นพิเศษ",
+    ],
+  },
+  {
+    title: "ผู้จัดการผลิตภัณฑ์แอป Mingalarpar",
+    category: "ผลิตภัณฑ์",
+    location: "ย่างกุ้ง เมียนมา หรือทำงานทางไกล",
+    summary: "ออกแบบประสบการณ์ใช้งานแอป Mingalarpar ตั้งแต่ลงทะเบียนจนถึงติดตามการโอน",
+    responsibilities: [
+      "กำหนดความต้องการของผลิตภัณฑ์และจัดลำดับความสำคัญของแผนพัฒนาแอป",
+      "ศึกษาความต้องการของผู้ใช้ในชุมชนชาวเมียนมาในไทย",
+      "ทำงานร่วมกับทีมวิศวกรรม ออกแบบ และกำกับดูแลอย่างใกล้ชิด",
+      "ติดตามตัวชี้วัดผลิตภัณฑ์และปรับปรุงประสบการณ์ลูกค้าอย่างต่อเนื่อง",
+    ],
+    qualifications: [
+      "มีประสบการณ์บริหารผลิตภัณฑ์อย่างน้อย 4 ปี โดยเฉพาะด้านฟินเทคหรือการโอนเงิน",
+      "เคยดูแลผลิตภัณฑ์ที่เน้นมือถือเป็นหลักตั้งแต่พัฒนาจนเปิดให้ใช้งาน",
+      "ใช้ภาษาอังกฤษได้คล่อง หากใช้ภาษาพม่าได้จะได้รับการพิจารณาเป็นพิเศษ",
+    ],
+  },
+  {
+    title: "หัวหน้าทีมบริการลูกค้า",
+    category: "บริการลูกค้า",
+    location: "ย่างกุ้ง เมียนมา",
+    summary: "สร้างและบริหารทีมบริการลูกค้าเพื่อช่วยให้ลูกค้าส่งเงินกลับบ้านได้อย่างมั่นใจ",
+    responsibilities: [
+      "วางระบบและบริหารขั้นตอนและเครื่องมือบริการลูกค้า",
+      "ดูแลข้อซักถามและข้อร้องเรียนที่ส่งต่อมาจากทีม",
+      "จัดทำฐานความรู้สองภาษาสำหรับงานบริการลูกค้า",
+      "ติดตามคุณภาพบริการและตัวชี้วัดความพึงพอใจของลูกค้า",
+    ],
+    qualifications: [
+      "มีประสบการณ์บริการลูกค้าอย่างน้อย 3 ปี และเป็นหัวหน้าทีมอย่างน้อย 1 ปี",
+      "ใช้ภาษาพม่าและอังกฤษได้คล่อง หากใช้ภาษาไทยได้จะเป็นข้อได้เปรียบ",
+      "อดทน เข้าใจผู้อื่น และใส่ใจประโยชน์ของลูกค้า",
+    ],
+  },
+  {
+    title: "วิศวกรแอปมือถืออาวุโส (React Native)",
+    category: "พัฒนาซอฟต์แวร์",
+    location: "ทำงานทางไกลในเมียนมาหรือไทย",
+    summary: "พัฒนาแอป Mingalarpar สำหรับลูกค้าในไทยที่ต้องการส่งเงินกลับบ้าน",
+    responsibilities: [
+      "พัฒนาและดูแลแอป Mingalarpar ด้วย React Native",
+      "เชื่อมต่อ API ฝั่งเซิร์ฟเวอร์และระบบพันธมิตรด้านการชำระเงินและ KYC",
+      "ดูแลมาตรฐานประสิทธิภาพ ความปลอดภัย และการเข้าถึง",
+      "ให้คำแนะนำวิศวกรรุ่นใหม่และตรวจทานโค้ด",
+    ],
+    qualifications: [
+      "มีประสบการณ์อย่างน้อย 5 ปีในการพัฒนาแอปมือถือที่เปิดใช้งานจริง รวมถึง React Native",
+      "มีประสบการณ์เชื่อมต่อ SDK ด้านการชำระเงินและยืนยันตัวตน",
+      "เชี่ยวชาญ TypeScript และทดสอบซอฟต์แวร์อย่างเป็นระบบ",
+    ],
+  },
+];
+
 const vacanciesMy: Vacancy[] = [
   { title: "စည်းမျဉ်းလိုက်နာမှုနှင့် AML အရာရှိ", category: "စည်းမျဉ်းလိုက်နာမှု", location: "ရန်ကုန်၊ မြန်မာ", summary: "Mingalarpar ၏ စည်းမျဉ်းလိုက်နာမှုလုပ်ငန်းများကို ဦးဆောင်ပြီး ငွေကြေးခဝါချမှုတိုက်ဖျက်ရေးနှင့် KYC စံနှုန်းများကို မြင့်မားစွာ ထိန်းသိမ်းပါ။", responsibilities: ["AML၊ KYC နှင့် CFT လိုက်နာမှုမူဘောင်ကို ရေးဆွဲထိန်းသိမ်းရန်", "ငွေလွှဲမှုများကို စောင့်ကြည့်စစ်ဆေးပြီး သံသယဖြစ်ဖွယ်လုပ်ဆောင်မှုများကို တင်ပြရန်", "မြန်မာနိုင်ငံရှိ စည်းမျဉ်းကြီးကြပ်ရေးအာဏာပိုင်များနှင့် ဆက်သွယ်ပြီး လိုအပ်သောအစီရင်ခံစာများ ပြင်ဆင်ရန်", "အဖွဲ့အတွင်း စည်းမျဉ်းလိုက်နာမှုမူဝါဒနှင့် လုပ်ထုံးလုပ်နည်းများကို သင်ကြားပေးရန်"], qualifications: ["ဘဏ္ဍာရေးအဖွဲ့အစည်း သို့မဟုတ် ငွေလွှဲလုပ်ငန်းတွင် Compliance၊ AML သို့မဟုတ် Risk Management အတွေ့အကြုံ ၃ နှစ်နှင့်အထက်", "မြန်မာနိုင်ငံ၏ ငွေလွှဲစည်းမျဉ်းများကို လုပ်ငန်းသုံးအဆင့် သိရှိနားလည်မှု", "ACAMS သို့မဟုတ် တူညီသော အရည်အချင်းလက်မှတ်ရှိပါက ဦးစားပေးမည်" ] },
   { title: "Mingalarpar အက်ပ် ထုတ်ကုန်မန်နေဂျာ", category: "ထုတ်ကုန်", location: "ရန်ကုန်၊ မြန်မာ (သို့မဟုတ် အဝေးမှ)", summary: "စာရင်းသွင်းခြင်းမှ ငွေလွှဲမှုခြေရာခံခြင်းအထိ Mingalarpar အက်ပ်၏ သုံးစွဲသူအတွေ့အကြုံကို ဖန်တီးတိုးတက်စေပါ။", responsibilities: ["ထုတ်ကုန်လိုအပ်ချက်များ သတ်မှတ်ပြီး အက်ပ်ဖွံ့ဖြိုးရေးအစီအစဉ်ကို ဦးစားပေးစီစဉ်ရန်", "ထိုင်းနိုင်ငံရှိ မြန်မာလူမှုအသိုင်းအဝိုင်းများနှင့် သုံးစွဲသူသုတေသန ပြုလုပ်ရန်", "အင်ဂျင်နီယာ၊ ဒီဇိုင်းနှင့် စည်းမျဉ်းလိုက်နာမှုအဖွဲ့များနှင့် ပူးပေါင်းဆောင်ရွက်ရန်", "ထုတ်ကုန်တိုင်းတာချက်များကို စောင့်ကြည့်ပြီး သုံးစွဲသူခရီးစဉ်ကို တိုးတက်အောင် ပြင်ဆင်ရန်"], qualifications: ["ထုတ်ကုန်စီမံခန့်ခွဲမှု အတွေ့အကြုံ ၄ နှစ်နှင့်အထက်၊ Fintech သို့မဟုတ် ငွေလွှဲလုပ်ငန်းအတွေ့အကြုံရှိပါက ဦးစားပေးမည်", "မိုဘိုင်းကို ဦးစားပေးသည့် ထုတ်ကုန်များကို အစမှအဆုံး ထုတ်ဝေဖူးသည့်အတွေ့အကြုံ", "အင်္ဂလိပ်ဘာသာ ကျွမ်းကျင်ရမည်၊ မြန်မာဘာသာတတ်ကျွမ်းမှုကို အထူးဦးစားပေးမည်"] },
@@ -93,9 +164,11 @@ const vacanciesMy: Vacancy[] = [
 
 const applicationEmail = "remittance@relianceandtrustmm.com";
 
-function applicationHref(title: string, isMyanmar: boolean) {
-  const subject = encodeURIComponent(isMyanmar ? `လျှောက်လွှာ: ${title}` : `Application: ${title}`);
-  const body = encodeURIComponent(isMyanmar
+function applicationHref(title: string, isMyanmar: boolean, isThai: boolean) {
+  const subject = encodeURIComponent(isThai ? `สมัครงานตำแหน่ง ${title}` : isMyanmar ? `လျှောက်လွှာ: ${title}` : `Application: ${title}`);
+  const body = encodeURIComponent(isThai
+    ? `เรียน ทีมงาน Reliance & Trust\n\nขอสมัครงานตำแหน่ง ${title} โดยแนบประวัติส่วนตัวและเอกสารประกอบมาด้วย\n\nชื่อ\nเบอร์โทรศัพท์\n\nขอบคุณ`
+    : isMyanmar
     ? `မင်္ဂလာပါ Reliance & Trust အဖွဲ့၊\n\n${title} ရာထူးအတွက် လျှောက်ထားလိုပါသည်။ ကျွန်ုပ်၏ CV နှင့် လိုအပ်သော အချက်အလက်များကို ပူးတွဲပေးပို့ထားပါသည်။\n\nအမည်:\nဖုန်းနံပါတ်:\n\nကျေးဇူးတင်ပါသည်။`
     : `Hello Reliance & Trust team,\n\nI would like to apply for the ${title} position. Please find my CV and supporting information attached.\n\nName:\nPhone number:\n\nThank you.`);
   return `mailto:${applicationEmail}?subject=${subject}&body=${body}`;
@@ -104,6 +177,7 @@ function applicationHref(title: string, isMyanmar: boolean) {
 export default function CareerListings() {
   const { language } = useSiteLanguage();
   const isMyanmar = language === "my";
+  const isThai = language === "th";
   const [selectedVacancy, setSelectedVacancy] = useState<Vacancy | null>(null);
   const dialogRef = useRef<HTMLDialogElement>(null);
 
@@ -114,25 +188,25 @@ export default function CareerListings() {
 
   const selectedVacancyIndex = selectedVacancy ? vacancies.findIndex((vacancy) => vacancy.title === selectedVacancy.title) : -1;
   const displaySelectedVacancy = selectedVacancy
-    ? (isMyanmar ? vacanciesMy[selectedVacancyIndex] : selectedVacancy)
+    ? (isThai ? vacanciesTh[selectedVacancyIndex] : isMyanmar ? vacanciesMy[selectedVacancyIndex] : selectedVacancy)
     : null;
 
   return <>
     <div className="career-listings grid gap-5 md:grid-cols-2">
       {vacancies.map((vacancy, index) => {
-        const displayVacancy = isMyanmar ? vacanciesMy[index] : vacancy;
+        const displayVacancy = isThai ? vacanciesTh[index] : isMyanmar ? vacanciesMy[index] : vacancy;
         return (
         <article key={vacancy.title} className="career-job-card rounded-[26px] p-6 md:p-8">
           <div className="flex items-start justify-between gap-4">
             <span className="career-job-icon grid size-12 shrink-0 place-items-center rounded-2xl"><BriefcaseBusiness aria-hidden="true" className="size-5" /></span>
-            <span className="career-job-type rounded-full px-3 py-1.5 text-[10px] font-extrabold uppercase tracking-wide">{isMyanmar ? "အချိန်ပြည့်" : "Full-time"}</span>
+            <span className="career-job-type rounded-full px-3 py-1.5 text-[10px] font-extrabold uppercase tracking-wide">{isThai ? "งานประจำ" : isMyanmar ? "အချိန်ပြည့်" : "Full-time"}</span>
           </div>
           <p className="career-job-category mt-6 text-[10px] font-extrabold uppercase tracking-[.15em]">{displayVacancy.category}</p>
           <h2 className="mt-2 text-xl font-extrabold leading-snug">{displayVacancy.title}</h2>
-          <p className="career-job-location mt-2 text-xs font-semibold">{displayVacancy.location} · {isMyanmar ? "အချိန်ပြည့်" : "Full-time"}</p>
+          <p className="career-job-location mt-2 text-xs font-semibold">{displayVacancy.location} · {isThai ? "งานประจำ" : isMyanmar ? "အချိန်ပြည့်" : "Full-time"}</p>
           <p className="career-job-summary mt-4 text-sm leading-6">{displayVacancy.summary}</p>
           <button type="button" className="career-details-button mt-6 inline-flex items-center gap-1 text-sm font-extrabold" onClick={() => setSelectedVacancy(vacancy)}>
-            {isMyanmar ? "အသေးစိတ်ကြည့်ရန်" : "View details"} <ChevronRight aria-hidden="true" className="size-4" />
+            {isThai ? "ดูรายละเอียด" : isMyanmar ? "အသေးစိတ်ကြည့်ရန်" : "View details"} <ChevronRight aria-hidden="true" className="size-4" />
           </button>
         </article>
       ); })}
@@ -142,26 +216,26 @@ export default function CareerListings() {
       {selectedVacancy && <>
         <header className="career-drawer-header">
           <div>
-            <p className="career-drawer-kicker">{displaySelectedVacancy?.category} · {isMyanmar ? "အချိန်ပြည့်" : "Full-time"}</p>
+            <p className="career-drawer-kicker">{displaySelectedVacancy?.category} · {isThai ? "งานประจำ" : isMyanmar ? "အချိန်ပြည့်" : "Full-time"}</p>
             <h2 id="career-drawer-title">{displaySelectedVacancy?.title}</h2>
             <p className="career-drawer-location">{displaySelectedVacancy?.location}</p>
           </div>
-          <button type="button" className="career-drawer-close" aria-label={isMyanmar ? "ရာထူးအသေးစိတ်ကို ပိတ်ရန်" : "Close vacancy details"} onClick={() => dialogRef.current?.close()}><X aria-hidden="true" className="size-5" /></button>
+          <button type="button" className="career-drawer-close" aria-label={isThai ? "ปิดรายละเอียดตำแหน่งงาน" : isMyanmar ? "ရာထူးအသေးစိတ်ကို ပိတ်ရန်" : "Close vacancy details"} onClick={() => dialogRef.current?.close()}><X aria-hidden="true" className="size-5" /></button>
         </header>
         <div className="career-drawer-body">
           <p className="career-drawer-summary">{displaySelectedVacancy?.summary}</p>
           <section>
-            <h3>{isMyanmar ? "သင်လုပ်ဆောင်ရမည့်တာဝန်များ" : "What you will do"}</h3>
+            <h3>{isThai ? "หน้าที่ความรับผิดชอบ" : isMyanmar ? "သင်လုပ်ဆောင်ရမည့်တာဝန်များ" : "What you will do"}</h3>
             <ul>{displaySelectedVacancy?.responsibilities.map((item) => <li key={item}><span className="career-list-check" aria-hidden="true">✓</span>{item}</li>)}</ul>
           </section>
           <section>
-            <h3>{isMyanmar ? "လိုအပ်သော အရည်အချင်းများ" : "What we look for"}</h3>
+            <h3>{isThai ? "คุณสมบัติที่เรามองหา" : isMyanmar ? "လိုအပ်သော အရည်အချင်းများ" : "What we look for"}</h3>
             <ul>{displaySelectedVacancy?.qualifications.map((item) => <li key={item}><span className="career-list-check" aria-hidden="true">✓</span>{item}</li>)}</ul>
           </section>
         </div>
         <footer className="career-drawer-footer">
-          <div><p className="text-sm font-extrabold text-ink">{isMyanmar ? "လျှောက်ထားရန် အသင့်ဖြစ်ပြီလား။" : "Ready to apply?"}</p><p className="mt-1 text-xs text-muted">{isMyanmar ? "လျှောက်လွှာနှင့် CV ကို ဤအီးမေးလ်သို့ ပေးပို့ပါ" : "Email your application and CV to"} {applicationEmail}</p></div>
-          <a className="career-apply-button inline-flex shrink-0 items-center gap-2 rounded-full px-5 py-3 text-sm font-extrabold" href={applicationHref(displaySelectedVacancy?.title ?? selectedVacancy.title, isMyanmar)}>{isMyanmar ? "အီးမေးလ်ဖြင့် လျှောက်ထားရန်" : "Apply by email"} <ArrowRight aria-hidden="true" className="size-4" /></a>
+          <div><p className="text-sm font-extrabold text-ink">{isThai ? "พร้อมสมัครแล้วหรือยัง" : isMyanmar ? "လျှောက်ထားရန် အသင့်ဖြစ်ပြီလား။" : "Ready to apply?"}</p><p className="mt-1 text-xs text-muted">{isThai ? "ส่งใบสมัครและประวัติส่วนตัวทางอีเมลไปที่" : isMyanmar ? "လျှောက်လွှာနှင့် CV ကို ဤအီးမေးလ်သို့ ပေးပို့ပါ" : "Email your application and CV to"} {applicationEmail}</p></div>
+          <a className="career-apply-button inline-flex shrink-0 items-center gap-2 rounded-full px-5 py-3 text-sm font-extrabold" href={applicationHref(displaySelectedVacancy?.title ?? selectedVacancy.title, isMyanmar, isThai)}>{isThai ? "สมัครทางอีเมล" : isMyanmar ? "အီးမေးလ်ဖြင့် လျှောက်ထားရန်" : "Apply by email"} <ArrowRight aria-hidden="true" className="size-4" /></a>
         </footer>
       </>}
     </dialog>
