@@ -1,0 +1,13 @@
+**
+!app/**
+!components/**
+!lib/**
+!public/**
+!scripts/**
+!functions/**
+!package*.json
+!next.config.ts
+!postcss.config.mjs
+!tsconfig.json
+!Caddyfile
+public/optimized/

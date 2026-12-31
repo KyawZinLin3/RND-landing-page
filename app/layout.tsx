@@ -12,13 +12,12 @@ export const metadata: Metadata = {
   title: "Reliance and Trust | Mingalarpar Remittance",
   description: "Discover Mingalarpar, the planned remittance service from Reliance and Trust Company Limited, focused on connecting Thailand and Myanmar.",
   icons: {
-    icon: "/rt-logo.svg",
+    icon: "/mingalarpar-logo-transparent.png",
   },
   openGraph: {
     title: "Reliance and Trust | Mingalarpar Remittance",
     description: "Discover the planned Thailand to Myanmar remittance service from Reliance and Trust Company Limited.",
     type: "website",
-    siteName: "Reliance and Trust",
     ...(siteUrl ? { url: siteUrl } : {}),
   },
   robots: indexingEnabled
@@ -27,35 +26,23 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  const structuredData = siteUrl ? {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "WebSite",
-        name: "Reliance and Trust",
-        alternateName: ["Reliance and Trust Company Limited", "Reliance & Trust"],
-        url: siteUrl,
-      },
-      {
-        "@type": "Organization",
-        name: "Reliance and Trust Company Limited",
-        alternateName: "Reliance & Trust",
-        url: siteUrl,
-        logo: `${siteUrl}/rt-logo.svg`,
-        description: "Reliance and Trust Company Limited is developing Mingalarpar, a planned remittance service focused on the Thailand–Myanmar corridor.",
-        brand: { "@type": "Brand", name: "Mingalarpar" },
-      },
-    ],
-  } : null;
-
   return (
-    <html lang="en" data-theme="light">
+    <html lang="en" data-theme="light" suppressHydrationWarning>
       <body className={manrope.variable}>
-        {indexingEnabled && structuredData && (
+        {indexingEnabled && siteUrl && (
           <script
             type="application/ld+json"
             dangerouslySetInnerHTML={{
-              __html: JSON.stringify(structuredData).replace(/</g, "\\u003c"),
+              __html: JSON.stringify({
+                "@context": "https://schema.org",
+                "@type": "Organization",
+                name: "Reliance and Trust Company Limited",
+                alternateName: "Reliance & Trust",
+                url: siteUrl,
+                logo: `${siteUrl}/mingalarpar-logo-transparent.png`,
+                description: "Reliance and Trust Company Limited is developing Mingalarpar, a planned remittance service focused on the Thailand–Myanmar corridor.",
+                brand: { "@type": "Brand", name: "Mingalarpar" },
+              }).replace(/</g, "\\u003c"),
             }}
           />
         )}

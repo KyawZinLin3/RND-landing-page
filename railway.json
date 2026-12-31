@@ -1,0 +1,26 @@
+{
+  "build": {
+    "builder": "DOCKERFILE",
+    "dockerfilePath": "Dockerfile",
+    "watchPatterns": [
+      "/app/**",
+      "/components/**",
+      "/lib/**",
+      "/public/**",
+      "/scripts/**",
+      "/package.json",
+      "/package-lock.json",
+      "/next.config.ts",
+      "/postcss.config.mjs",
+      "/tsconfig.json",
+      "/Caddyfile",
+      "/Dockerfile",
+      "/.dockerignore",
+      "/railway.json"
+    ]
+  },
+  "deploy": {
+    "healthcheckPath": "/",
+    "healthcheckTimeout": 90
+  }
+}

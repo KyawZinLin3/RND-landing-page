@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { indexingEnabled, siteUrl } from "@/lib/site-seo";
 
-export const dynamic = "force-dynamic";
+export const dynamic = "force-static";
 
 export default function robots(): MetadataRoute.Robots {
   if (!indexingEnabled) {
@@ -14,4 +14,3 @@ export default function robots(): MetadataRoute.Robots {
     ...(siteUrl ? { sitemap: `${siteUrl}/sitemap.xml`, host: siteUrl } : {}),
   };
 }
-

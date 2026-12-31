@@ -1,7 +1,7 @@
 import { NextResponse } from "next/server";
 import { indexingEnabled, siteUrl } from "@/lib/site-seo";
 
-export const dynamic = "force-dynamic";
+export const dynamic = "force-static";
 
 export function GET() {
   if (!indexingEnabled || !siteUrl) {
@@ -14,4 +14,3 @@ export function GET() {
     headers: { "Content-Type": "text/plain; charset=utf-8", "Cache-Control": "public, max-age=3600" },
   });
 }
-

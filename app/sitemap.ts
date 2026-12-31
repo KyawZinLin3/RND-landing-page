@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { indexingEnabled, siteUrl } from "@/lib/site-seo";
 
-export const dynamic = "force-dynamic";
+export const dynamic = "force-static";
 
 const publicRoutes = [
   "",
@@ -23,4 +23,3 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: route === "" ? 1 : 0.7,
   }));
 }
-
